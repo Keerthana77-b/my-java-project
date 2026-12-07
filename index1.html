@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VAZHITHUNAI - Your Companion for Every Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🌍 VAZHITHUNAI</div>
+        <nav>
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('match')">AI Match</button>
+            <button onclick="showPage('planner')">Journey Planner</button>
+            <button onclick="showPage('room')">Journey Room</button>
+            <button onclick="showPage('safety')">🛡️ Safety</button>
+        </nav>
+    </header>
+
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page active">
+
+        <div class="hero">
+            <h1>Your Companion for Every Journey</h1>
+
+            <p>
+                Travel based on your purpose, connect with like-minded people,
+                plan your journey and stay connected with safety.
+            </p>
+
+            <h2>🎯 What is your purpose?</h2>
+
+            <div class="purpose-container">
+                <button onclick="selectPurpose('Food')">🍴 Food</button>
+                <button onclick="selectPurpose('Nature')">🏔️ Nature</button>
+                <button onclick="selectPurpose('Culture')">🏛️ Culture</button>
+                <button onclick="selectPurpose('Research')">🔬 Research</button>
+                <button onclick="selectPurpose('Higher Studies')">🎓 Higher Studies</button>
+                <button onclick="selectPurpose('Exploration')">🌎 Exploration</button>
+            </div>
+
+            <h2>🌍 Travel Type</h2>
+
+            <div class="travel-type">
+                <button onclick="selectTravel('Domestic')">🇮🇳 Domestic</button>
+                <button onclick="selectTravel('International')">✈️ International</button>
+            </div>
+
+            <button class="main-btn" onclick="showPage('match')">
+                🚀 START MY JOURNEY
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- AI MATCHING -->
+    <section id="match" class="page">
+
+        <div class="card">
+
+            <h1>🤖 AI Travel Matching</h1>
+
+            <p>Find people who share your purpose and interests.</p>
+
+            <div class="match-info">
+                <p><strong>Purpose:</strong> <span id="selectedPurpose">Not selected</span></p>
+                <p><strong>Travel Type:</strong> <span id="selectedTravel">Not selected</span></p>
+            </div>
+
+            <button class="main-btn" onclick="findMatches()">
+                🔍 FIND MY MATCH
+            </button>
+
+            <div id="matches" class="matches
